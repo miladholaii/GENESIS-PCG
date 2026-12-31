@@ -1,0 +1,356 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "ir-narrow",
+      "label": "خانهٔ باریک تهرانی",
+      "kind": "home",
+      "width": 6.4,
+      "depth": 11.5,
+      "storeys": 2,
+      "ring": [
+        0.04,
+        0.04,
+        0.95,
+        0.04,
+        0.95,
+        0.7,
+        0.76,
+        0.7,
+        0.76,
+        0.96,
+        0.04,
+        0.96
+      ],
+      "refUrl": "https://www.caoi.ir/en/projects/item/1515"
+    },
+    {
+      "id": "ir-courtyard",
+      "label": "خانهٔ حیاط‌دار کاشان",
+      "kind": "home",
+      "width": 11.5,
+      "depth": 13,
+      "storeys": 2,
+      "ring": [
+        0.03,
+        0.04,
+        0.33,
+        0.04,
+        0.33,
+        0.64,
+        0.66,
+        0.64,
+        0.66,
+        0.04,
+        0.97,
+        0.04,
+        0.97,
+        0.96,
+        0.03,
+        0.96
+      ],
+      "refUrl": "https://www.archnet.org/sites/4750"
+    },
+    {
+      "id": "ir-corner",
+      "label": "خانهٔ گوشه‌ای یزد",
+      "kind": "home",
+      "width": 9,
+      "depth": 11.5,
+      "storeys": 2,
+      "ring": [
+        0.05,
+        0.05,
+        0.79,
+        0.05,
+        0.97,
+        0.24,
+        0.97,
+        0.97,
+        0.05,
+        0.97
+      ],
+      "refUrl": "https://whc.unesco.org/en/list/1544/"
+    },
+    {
+      "id": "ir-row",
+      "label": "خانهٔ ردیفی محله",
+      "kind": "home",
+      "width": 6,
+      "depth": 10,
+      "storeys": 2,
+      "ring": [
+        0.02,
+        0.04,
+        0.98,
+        0.04,
+        0.98,
+        0.96,
+        0.02,
+        0.96
+      ],
+      "refUrl": "https://www.archnet.org/sites/21590"
+    },
+    {
+      "id": "ir-apartment",
+      "label": "آپارتمان کوچک تهران",
+      "kind": "apartment",
+      "width": 10,
+      "depth": 13,
+      "storeys": 3,
+      "ring": [
+        0.02,
+        0.04,
+        0.97,
+        0.04,
+        0.97,
+        0.97,
+        0.65,
+        0.97,
+        0.65,
+        0.81,
+        0.02,
+        0.81
+      ],
+      "refUrl": "https://www.caoi.ir/en/projects/item/1515"
+    },
+    {
+      "id": "ir-shop-home",
+      "label": "مغازه‌مسکونی گذر",
+      "kind": "mixed",
+      "width": 7.5,
+      "depth": 12,
+      "storeys": 2,
+      "ring": [
+        0.02,
+        0.04,
+        0.98,
+        0.04,
+        0.98,
+        0.96,
+        0.36,
+        0.96,
+        0.36,
+        0.79,
+        0.02,
+        0.79
+      ],
+      "refUrl": "https://www.archnet.org/sites/4749"
+    },
+    {
+      "id": "ir-apartment-compact",
+      "label": "آپارتمان تک‌واحد در طبقه",
+      "kind": "apartment",
+      "width": 7,
+      "depth": 11,
+      "storeys": 3,
+      "ring": [
+        0.02,
+        0.04,
+        0.98,
+        0.04,
+        0.98,
+        0.96,
+        0.02,
+        0.96
+      ],
+      "refUrl": "https://www.caoi.ir/en/projects/item/1515"
+    },
+    {
+      "id": "ir-apartment-corner",
+      "label": "آپارتمان گوشه‌ای جمع‌وجور",
+      "kind": "apartment",
+      "width": 11,
+      "depth": 12,
+      "storeys": 4,
+      "ring": [
+        0.02,
+        0.04,
+        0.86,
+        0.04,
+        0.98,
+        0.16,
+        0.98,
+        0.96,
+        0.02,
+        0.96
+      ],
+      "refUrl": "https://www.caoi.ir/en/projects/item/1515"
+    },
+    {
+      "id": "ir-shop-home-narrow",
+      "label": "مغازه‌مسکونی باریک",
+      "kind": "mixed",
+      "width": 5.8,
+      "depth": 11,
+      "storeys": 2,
+      "ring": [
+        0.02,
+        0.04,
+        0.98,
+        0.04,
+        0.98,
+        0.96,
+        0.02,
+        0.96
+      ],
+      "refUrl": "https://www.archnet.org/sites/21590"
+    },
+    {
+      "id": "ir-shop-home-court",
+      "label": "مغازه‌مسکونی با حیاط پشتی",
+      "kind": "mixed",
+      "width": 10,
+      "depth": 13,
+      "storeys": 3,
+      "ring": [
+        0.02,
+        0.04,
+        0.98,
+        0.04,
+        0.98,
+        0.96,
+        0.66,
+        0.96,
+        0.66,
+        0.67,
+        0.34,
+        0.67,
+        0.34,
+        0.96,
+        0.02,
+        0.96
+      ],
+      "refUrl": "https://www.archnet.org/sites/18639"
+    },
+    {
+      "id": "ir-pocket-park",
+      "label": "پارک محلی تهران",
+      "kind": "park",
+      "width": 30,
+      "depth": 34,
+      "storeys": 0,
+      "ring": [
+        0.04,
+        0.04,
+        0.96,
+        0.04,
+        0.96,
+        0.8,
+        0.81,
+        0.96,
+        0.04,
+        0.96
+      ],
+      "refUrl": "https://caoi.ir/en/projects/item/1042-white-bird-park.html",
+      "guides": [
+        [
+          0.5,
+          0.04,
+          0.5,
+          0.23,
+          0.26,
+          0.23,
+          0.26,
+          0.71,
+          0.74,
+          0.71,
+          0.74,
+          0.23,
+          0.5,
+          0.23
+        ]
+      ]
+    },
+    {
+      "id": "ir-persian-garden",
+      "label": "باغ محوری ایرانی",
+      "kind": "park",
+      "width": 36,
+      "depth": 54,
+      "storeys": 0,
+      "ring": [
+        0.02,
+        0.04,
+        0.98,
+        0.04,
+        0.98,
+        0.96,
+        0.02,
+        0.96
+      ],
+      "refUrl": "https://whc.unesco.org/en/list/1372",
+      "guides": [
+        [
+          0.5,
+          0.04,
+          0.5,
+          0.96
+        ],
+        [
+          0.08,
+          0.5,
+          0.92,
+          0.5
+        ]
+      ]
+    },
+    {
+      "id": "ir-neighborhood-square",
+      "label": "میدان محله",
+      "kind": "park",
+      "width": 38,
+      "depth": 30,
+      "storeys": 0,
+      "ring": [
+        0.08,
+        0.04,
+        0.92,
+        0.04,
+        0.98,
+        0.12,
+        0.98,
+        0.88,
+        0.92,
+        0.96,
+        0.08,
+        0.96,
+        0.02,
+        0.88,
+        0.02,
+        0.12
+      ],
+      "refUrl": "https://whc.unesco.org/en/list/115",
+      "guides": [
+        [
+          0.5,
+          0.04,
+          0.5,
+          0.36,
+          0.28,
+          0.36,
+          0.28,
+          0.67,
+          0.72,
+          0.67,
+          0.72,
+          0.36,
+          0.5,
+          0.36
+        ],
+        [
+          0.02,
+          0.5,
+          0.28,
+          0.5
+        ],
+        [
+          0.72,
+          0.5,
+          0.98,
+          0.5
+        ]
+      ]
+    }
+  ]
+}

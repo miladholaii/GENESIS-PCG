@@ -1,0 +1,32 @@
+{
+  "ue5-pcg-building": {
+    "guide": "Fit openings inside the wall and frame before adjusting facade detail. Preserve lot boundaries."
+  },
+  "ue5-debug-validation": {
+    "guide": "Prioritize invalid geometry and out-of-bounds inputs before tuning secondary symptoms."
+  },
+  "ue-procedural-generation": {
+    "guide": "Keep spline sampling fine enough for bends. Favor fewer samples for editing, finer for detail."
+  },
+  "ue-physics-collision": {
+    "guide": "Resolve overlaps and self-crossings before judging slope. Never infer collision from visibility."
+  },
+  "ue-materials-rendering": {
+    "guide": "Prefer material-only changes to rebuilding geometry. Retain the requested surface appearance."
+  },
+  "unreal-performance": {
+    "guide": "Optimize the preview bottleneck first. Prefer coarser grids for speed, retain detail for close views."
+  },
+  "unreal-testing": {
+    "guide": "For repeatable validation prioritize invalid outlines, then coverage, then steep segments."
+  },
+  "unreal-editor-tooling": {
+    "guide": "Change only preview timing while editing. Keep final geometry and locked settings unchanged."
+  },
+  "materials-shading-pipeline": {
+    "guide": "Keep joints readable at the chosen resolution and preserve the intended roughness and stone scale."
+  },
+  "scenario-unreal-world-building": {
+    "guide": "Verify loaded terrain coverage before grading. Review steep segments against contours and preserve terrain layers."
+  }
+}

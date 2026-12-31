@@ -1,0 +1,27 @@
+# Unreal and Visual Studio outputs
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+.vs/
+*.sln
+*.suo
+*.user
+*.VC.db
+*.exe
+*.pdb
+*.dll
+*.log
+__pycache__/
+*.pyc
+# Local work and licensed integrations
+/Content/
+/Plans/
+/Plugins/HoudiniEngine/
+*.hdalc
+*.hdanc
+.env*
+*.key
+*.pem
+*.zip
+*.7z

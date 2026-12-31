@@ -1,0 +1,54 @@
+{
+  "points_cm": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      680,
+      50,
+      24
+    ],
+    [
+      810,
+      360,
+      40
+    ],
+    [
+      440,
+      310,
+      15
+    ],
+    [
+      395,
+      550,
+      32
+    ],
+    [
+      50,
+      460,
+      5
+    ]
+  ],
+  "closed": true,
+  "origin_cm": [
+    0,
+    0,
+    0
+  ],
+  "height_cm": 280,
+  "thickness_cm": 24,
+  "step_cm": 35,
+  "trace_ground": false,
+  "mask": "mask.png",
+  "width_cm": 384,
+  "paving_origin_cm": [
+    0,
+    -300,
+    2
+  ],
+  "seed": 8142,
+  "crack_probability": 0.65,
+  "tile_id": 0
+}
