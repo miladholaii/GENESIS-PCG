@@ -29,6 +29,10 @@ The 0.8.2 editor preview is a multi-component project, not a single procedural g
 
 The project's broader goal is a shared, inspectable foundation that other developers can study, extend and adapt to their own environments rather than rebuilding every planning tool from scratch. Open source enables review and contributions to geometry algorithms, stability, performance, engine compatibility, examples and documentation. See [development](#development) and [limitations](#limitations) for the present scope.
 
+## Related research and development: Genesis Animation
+
+Alongside Genesis PCG, development is underway on Genesis Animation, a separate Unreal Engine initiative exploring automated animation creation through an eight-agent collaborative workflow. The goal is to investigate how specialised agents can cooperate on animation tasks and reduce repetitive production work for independent developers. This is ongoing research and development, not a feature of the current Genesis PCG 0.8.2 preview. No animation implementation or performance claims are made for this repository.
+
 ## What you can do
 
 | Workflow | Tools and output |
