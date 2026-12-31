@@ -12,7 +12,22 @@ Use, modify, redistribute and sell the original Genesis PCG code, including in c
 
 Genesis PCG helps environment artists plan a city on an Unreal Landscape. Pick a working area, inspect the slopes, draw the streets that matter and preview how the rest of the neighborhood could fit. The repository includes the **GenesisLab** Unreal project, a C++ plugin and the **Genesis Studio** desktop editor.
 
-![Terrain analysis on a synthetic landscape in Genesis Studio](docs/images/map.png)
+## Why Genesis PCG exists
+
+Creating believable, editable environments for games involves more than scattering objects. Level designers must reconcile terrain, grade, road alignments, intersections, sidewalks, districts, parcels and buildings while preserving artistic control. Independent teams often build these systems separately and repeatedly adapt them to new maps.
+
+Genesis PCG aims to reduce that integration burden through one open, reusable environment-generation toolkit for Unreal Engine. It brings terrain analysis, procedural planning and manual editing into the same workflow. Designers can keep important hand-authored routes, inspect generated alternatives and decide what to apply to their level. It is intended to help independent game developers, small teams, technical artists and developers studying procedural geometry.
+
+## Project scope and engineering
+
+The 0.8.2 editor preview is a multi-component project, not a single procedural graph:
+
+- **Unreal integration:** separate C++ editor and runtime modules, a sample Unreal project, terrain capture and edit-layer workflows, procedural road and surface geometry.
+- **Genesis Studio:** a C# desktop editor organised into 32 source files under its feature-module directories, covering terrain, roads, urban layout, buildings, patterns, validation, previews and history.
+- **Interoperability:** Python tooling, optional Houdini integration and heightmap exchange for terrain workflows. Local model advice is optional; the basic editor does not depend on a hosted AI service.
+- **Verification:** seven test and benchmark source files are included, together with build and focused editor-test instructions. This is a preview; independent build and test verification is still needed.
+
+The project's broader goal is a shared, inspectable foundation that other developers can study, extend and adapt to their own environments rather than rebuilding every planning tool from scratch. Open source enables review and contributions to geometry algorithms, stability, performance, engine compatibility, examples and documentation. See [development](#development) and [limitations](#limitations) for the present scope.
 
 ## What you can do
 
@@ -24,8 +39,6 @@ Genesis PCG helps environment artists plan a city on an Unreal Landscape. Pick a
 | Edit roads | Adjust splines, junctions and road profiles. Choose sidewalks, curbs, drainage, medians and planting strips. |
 | Place buildings | Divide blocks into parcels and use frontage or footprint patterns to create editable building massing. The [Iranian pattern library](Plugins/GenesisPCG/Studio/Modules/Patterns/IranianPatterns.json) includes building and open-space shapes. |
 | Detail surfaces | Use procedural wall and paving tools, including mask-based paving variation. |
-
-![Earthworks preview on synthetic terrain](docs/images/earthmap.png)
 
 ## Build on Windows
 
@@ -62,6 +75,10 @@ The first command that builds Studio writes `GenesisStudio.exe` beside its scrip
 - **Gaea** exchanges terrain through heightmap files. Its tools and license are separate.
 - **Houdini Engine** is optional and disabled in the sample project. For that workflow install a compatible SideFX plugin, enable it in the project and use a licensed Houdini environment to build the layout asset from [the supplied scripts](Plugins/GenesisPCG/Houdini). The compiled asset is excluded.
 - **Local advice** can use LM Studio on localhost port 1234. The basic editor workflow does not require a model.
+
+## Contributing and maintenance
+
+Genesis PCG welcomes reproducible bug reports and focused improvements. Useful contributions include small synthetic terrain examples, road and junction edge cases, regression tests, accessibility and editor usability, and clearer setup instructions. Please include the Unreal version, reproduction steps and the expected versus actual result. Do not include proprietary level assets, credentials or private project data. Discuss larger architectural changes in an issue before proposing a pull request.
 
 ## Development
 
