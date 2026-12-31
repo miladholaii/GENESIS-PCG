@@ -1,83 +1,21 @@
-Genesis PCG Community License 1.0
+MIT License
 
-Copyright © 2026 Milad Holaii
-All rights reserved except as expressly granted below.
+Copyright (c) 2026 Milad Holaii
 
-1. Scope
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
 
-This license applies to the code, documentation, patterns and other materials
-in this repository that Milad Holaii (the Licensor) has the right to license
-(the Software). It covers original and modified copies, in source and compiled
-form. You may be an individual or an organization.
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
 
-2. Free use and modification
-
-Subject to these terms, the Licensor grants you a worldwide, non-exclusive,
-royalty-free license to download, copy, study, build, run and modify the
-Software for personal use and internal work, including commercial projects.
-You may share working copies within your project team solely for that work.
-Each recipient must receive this license and follow its terms.
-
-3. Products and output
-
-You may use, publish, deliver and sell your own work made with the Software,
-including games, animations, rendered images, architectural visualizations,
-maps and generated geometry. You owe the Licensor no royalties or mandatory
-screen credit for such work. Calling a copy of the Software an output does
-not make it one.
-
-You may distribute the compiled portions of GenesisRuntime and supporting
-assets needed to run a finished product only as integral parts of that product.
-End users must not receive the Software as a reusable tool, plugin, editor,
-SDK or source library. Preserve the copyright notice and include this license
-in the product's third-party notices if it embeds those runtime components.
-These terms do not license your own product to others.
-
-4. Attribution and collaboration
-
-Keep the original authorship, copyright and license notices intact. Mark
-modified copies clearly and identify your changes. You may take credit for
-your own contributions but may not claim authorship of Genesis PCG, present
-a derivative as your own original software or imply official endorsement.
-
-You may submit issues and proposed changes to the official repository and
-use GitHub forks for collaboration. Nothing here limits rights independently
-granted under GitHub's Terms of Service, including viewing and forking public
-repositories on GitHub. Contributions intentionally submitted for inclusion
-are offered under this license unless separately agreed in writing.
-Contributors retain ownership of their contributions.
-
-5. Restrictions
-
-Except as expressly allowed above or by applicable law, you need prior written
-permission from the Licensor to redistribute, publish, sublicense, sell,
-rent or license the Software or any modified version, in whole or in part.
-This includes free reposts outside the permitted collaboration workflow,
-rebranded editions, paid bundles, selling extracted code as another plugin,
-and listings on Fab or other marketplaces. You may charge for your creative
-work under section 3. You may not charge for access to the Software itself.
-
-6. Other rights
-
-This license grants no rights to third-party software, content or trademarks.
-You must obtain any required permissions and comply with the applicable
-terms for Unreal Engine, Houdini, Gaea and any other dependencies. No
-permission here overrides their distribution restrictions. Rights that
-cannot legally be waived or restricted remain unaffected.
-
-7. Termination
-
-Your rights under this license end automatically if you breach its terms.
-You must then stop exercising those rights. This does not terminate rights
-already granted to compliant recipients of finished products under section 3.
-
-8. Disclaimer
-
-To the fullest extent permitted by applicable law, the Software is provided
-as is, without warranties of any kind, including merchantability, fitness for
-a particular purpose and non-infringement. To the same extent, the Licensor
-and contributors are not liable for claims, damages or losses arising from
-the Software or its use.
-
-This English license controls over summaries or translations.
-Official repository: https://github.com/miladholaii/GENESIS-PCG
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

@@ -4,14 +4,9 @@
 
 ## License and permitted use
 
-**[Genesis PCG Community License 1.0](LICENSE)** · Source available · Copyright © 2026 Milad Holaii
+**[MIT License](LICENSE)** · Open source · Copyright © 2026 Milad Holaii
 
-- **Free to use** for personal and commercial projects. Study, build and modify Genesis internally, collaborate through GitHub forks and submit contributions.
-- **Sell your work** including games, animations, maps and architectural visualizations without Genesis royalties. A finished product may embed necessary compiled runtime components with the notices required by section 3.
-- **Keep the original credits** and identify modifications. Do not claim Genesis as your own or rename and republish it.
-- **Written permission is required** to sell or redistribute Genesis itself, modified editions or extracted code outside the license exceptions. This includes Fab and other marketplaces. Third-party terms still apply.
-
-The [full English license](LICENSE) governs.
+Use, modify, redistribute and sell the original Genesis PCG code, including in commercial projects, under the MIT License. Keep the copyright and permission notices with copies or substantial portions. Contributions and third-party materials remain subject to their applicable terms. See [third-party notices](THIRD_PARTY_NOTICES.md).
 
 [راهنمای فارسی](README.fa.md) · [Build](#build-on-windows) · [First city](#first-city) · [Limitations](#limitations)
 
