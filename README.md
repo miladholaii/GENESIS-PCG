@@ -2,6 +2,17 @@
 
 **Procedural World Generation Toolkit for Unreal Engine** · 0.8.2 · Windows x64 · Editor preview
 
+## License and permitted use
+
+**[Genesis PCG Community License 1.0](LICENSE)** · Source available · Copyright © 2026 Milad Holaii
+
+- **Free to use** for personal and commercial projects. Study, build and modify Genesis internally, collaborate through GitHub forks and submit contributions.
+- **Sell your work** including games, animations, maps and architectural visualizations without Genesis royalties. A finished product may embed necessary compiled runtime components with the notices required by section 3.
+- **Keep the original credits** and identify modifications. Do not claim Genesis as your own or rename and republish it.
+- **Written permission is required** to sell or redistribute Genesis itself, modified editions or extracted code outside the license exceptions. This includes Fab and other marketplaces. Third-party terms still apply.
+
+The [full English license](LICENSE) governs.
+
 [راهنمای فارسی](README.fa.md) · [Build](#build-on-windows) · [First city](#first-city) · [Limitations](#limitations)
 
 Genesis PCG helps environment artists plan a city on an Unreal Landscape. Pick a working area, inspect the slopes, draw the streets that matter and preview how the rest of the neighborhood could fit. The repository includes the **GenesisLab** Unreal project, a C++ plugin and the **Genesis Studio** desktop editor.
